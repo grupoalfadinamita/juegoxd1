@@ -1,0 +1,64 @@
+CAZAFANTASMAS - El escape del laboratorio
+=========================================
+
+CÓMO JUGAR
+  1. Instala Python 3.9 o superior.
+  2. En una terminal, dentro de esta carpeta:
+         pip install -r requirements.txt
+         python main.py
+
+MENÚ PRINCIPAL
+  - INICIO          -> elige nivel (los niveles se desbloquean al pasar el anterior)
+  - CONFIGURACIÓN   -> sonido, volumen, pantalla completa
+    (cada nivel tiene su propia dificultad: N1 Fácil, N2 Normal, N3 Difícil)
+  - SALIR
+
+HISTORIA (Nivel 1: El Bosque Brillante)
+  Un experimento del laboratorio salió mal y los fantasmas escaparon al bosque.
+  Mundo abierto y luminoso (sin oscuridad): explora libremente, derrota a los
+  12 fantasmas, toma la llave dorada que aparece cuando cae el último y cruza
+  la puerta del fondo del mundo para completar el nivel.
+
+NUEVO
+  - Nivel 1 y 2: la llave dorada esta ARRIBA de una torre. Sube por las escaleras
+    (W / flecha arriba cerca de la escalera, S para bajar, Espacio para soltarte),
+    toma la llave y HUYE a la puerta: al tomarla los fantasmas despiertan y te persiguen.
+  - Nivel 2 "El Pantano Azul": todo el mundo esta inundado y la MAREA sube y baja.
+    Nada con W / Espacio, mira la barra de AIRE (si llega a 0 pierdes corazones) y
+    busca burbujas de aire. Cerca de la superficie, salta para salir del agua.
+  - Nivel 3 "Las Escaleras del Cielo": islas con VACIOS (si caes pierdes), 9 tipos de monstruos
+    y zonas bloqueadas (derrota a todos para avanzar). Sube la torre de 3 pisos, toma la llave,
+    baja y cruza la puerta. Poderes nuevos: L / C = bola de fuego (recoge fuego), I / V = dash de fuego en area.
+  - Nivel 4 y Nivel 5 (dragon y princesa): pendientes (sprites en assets/future).
+
+CONTROLES
+  A / D o flechas ....... mover
+  W / Espacio / ↑ ....... saltar (mantén pulsado para saltar más alto)
+  S / ↓ ................. bajar de una plataforma
+  J / Z / clic izquierdo  espada
+  K / X / clic derecho .. lanzar bomba (daño en área)
+  Esc / P ............... pausa
+
+CONSEJOS
+  - Recoge bombas y corazones repartidos por el mundo.
+  - La flecha naranja en el borde de la pantalla señala al fantasma más cercano.
+  - La barra superior muestra tu avance y dónde quedan fantasmas.
+
+ESTRUCTURA
+  main.py              juego completo
+  assets/images/       sprites y fondos usados
+  assets/sfx/          sonidos y música (generados para este juego)
+  assets/future/       fondos reservados para próximos niveles
+  settings.json        se crea solo al cambiar la configuración
+
+NIVEL 3 "La Cueva de Lava" (de noche)
+  - Mapa largo con lava: cruza saltando por las plataformas. Si caes a la lava, pierdes.
+  - Barreras rosadas: derrota a todos los enemigos de la zona para avanzar.
+  - UNA escalera por bloque: sube a la torre del medio, toma la llave, baja y cruza la puerta.
+  - Poderes: L / C bola de fuego, I / V dash de fuego.
+
+HISTORIA NARRADA
+  - Durante el juego aparecen textos con la historia. Enter = siguiente, Tab = omitir todo.
+
+PROGRESO
+  - Se guarda en settings.json ("desbloqueado"). Truco para probar: en la pantalla de niveles pulsa F9.

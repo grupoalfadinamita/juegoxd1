@@ -1,0 +1,51 @@
+{
+ "idle": {
+  "frames": 31,
+  "w": 89,
+  "h": 88,
+  "anchor_x": 45,
+  "feet_y": 88
+ },
+ "walk": {
+  "frames": 31,
+  "w": 128,
+  "h": 89,
+  "anchor_x": 53,
+  "feet_y": 87
+ },
+ "attack": {
+  "frames": 31,
+  "w": 208,
+  "h": 90,
+  "anchor_x": 67,
+  "feet_y": 88
+ },
+ "death": {
+  "frames": 31,
+  "w": 128,
+  "h": 85,
+  "anchor_x": 52,
+  "feet_y": 84
+ },
+ "buff": {
+  "frames": 31,
+  "w": 132,
+  "h": 85,
+  "anchor_x": 57,
+  "feet_y": 84
+ },
+ "range": {
+  "frames": 31,
+  "w": 203,
+  "h": 85,
+  "anchor_x": 70,
+  "feet_y": 84
+ },
+ "dash": {
+  "frames": 31,
+  "w": 435,
+  "h": 87,
+  "anchor_x": 145,
+  "feet_y": 85
+ }
+}
